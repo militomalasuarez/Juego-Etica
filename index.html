@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Juego - Licencias Creative Commons</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <main class="container">
+
+        <header>
+
+            <h1>¿Qué tipo de licencia es?</h1>
+
+            <p>
+                Haz clic en un sobre para descubrir el caso y selecciona la licencia correcta.
+            </p>
+
+        </header>
+
+        <!-- Barra de progreso -->
+
+        <section class="progress-container">
+
+            <div class="progress-text">
+
+                <span>Progreso</span>
+
+                <span id="progressNumber">0 / 4</span>
+
+            </div>
+
+            <div class="progress-bar">
+
+                <div id="progressFill"></div>
+
+            </div>
+
+        </section>
+
+        <!-- SOBRES -->
+
+        <section id="envelopes" class="envelopes">
+
+            <div class="envelope" data-id="0">
+
+                <div class="flap"></div>
+
+                <div class="paper"></div>
+
+                <div class="label">Sobre 1</div>
+
+            </div>
+
+            <div class="envelope" data-id="1">
+
+                <div class="flap"></div>
+
+                <div class="paper"></div>
+
+                <div class="label">Sobre 2</div>
+
+            </div>
+
+            <div class="envelope" data-id="2">
+
+                <div class="flap"></div>
+
+                <div class="paper"></div>
+
+                <div class="label">Sobre 3</div>
+
+            </div>
+
+            <div class="envelope" data-id="3">
+
+                <div class="flap"></div>
+
+                <div class="paper"></div>
+
+                <div class="label">Sobre 4</div>
+
+            </div>
+
+        </section>
+
+        <!-- TARJETA -->
+
+        <section id="card" class="card hidden">
+
+            <div class="card-header">
+
+                <h2 id="caseTitle"></h2>
+
+            </div>
+
+            <div class="card-body">
+
+                <p id="caseText"></p>
+
+                <div id="answers" class="answers"></div>
+
+                <button id="checkButton">
+                    Comprobar respuesta
+                </button>
+
+                <button id="correctButton" class="hidden">
+                    🎈 Respuesta correcta
+                </button>
+
+            </div>
+
+        </section>
+
+        <!-- GLOBO -->
+
+        <div id="balloon" class="balloon hidden">
+
+            <h2 id="balloonTitle">
+
+                🎉 ¡Respuesta Correcta!
+
+            </h2>
+
+            <h3 id="correctAnswer"></h3>
+
+            <button id="backButton">
+
+                Regresar
+
+            </button>
+
+        </div>
+
+        <!-- CONFETI -->
+
+        <div id="confetti"></div>
+
+        <!-- PANTALLA FINAL -->
+
+        <section id="finishScreen" class="finish hidden">
+
+            <h2>
+
+                🏆 ¡Felicidades!
+
+            </h2>
+
+            <p>
+
+                Has completado todas las preguntas.
+
+            </p>
+
+            <button id="restart">
+
+                Jugar nuevamente
+
+            </button>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

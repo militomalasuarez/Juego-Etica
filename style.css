@@ -1,0 +1,915 @@
+/*=========================================================
+        JUEGO LICENCIAS CREATIVE COMMONS
+        ESTILOS COMPLETOS
+=========================================================*/
+
+
+/*=========================================================
+        ESTILOS GENERALES
+=========================================================*/
+
+*{
+
+    margin:0;
+
+    padding:0;
+
+    box-sizing:border-box;
+
+}
+
+
+body{
+
+    font-family:'Poppins',sans-serif;
+
+    background:
+    linear-gradient(
+        135deg,
+        #FFE5EC,
+        #FDE2FF,
+        #E4C1F9
+    );
+
+    min-height:100vh;
+
+    overflow-x:hidden;
+
+}
+
+
+
+.container{
+
+    width:90%;
+
+    max-width:1200px;
+
+    margin:auto;
+
+    padding:40px 20px;
+
+    text-align:center;
+
+}
+
+
+
+/*=========================================================
+        TITULO
+=========================================================*/
+
+
+h1{
+
+    font-size:3rem;
+
+    color:#8E2DE2;
+
+    margin-bottom:15px;
+
+}
+
+
+
+header p{
+
+    color:#555;
+
+    font-size:1.1rem;
+
+    margin-bottom:35px;
+
+}
+
+
+
+/*=========================================================
+        BARRA DE PROGRESO
+=========================================================*/
+
+
+.progress-container{
+
+    width:100%;
+
+    max-width:700px;
+
+    margin:0 auto 40px;
+
+}
+
+
+
+.progress-text{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    margin-bottom:10px;
+
+    font-weight:600;
+
+    color:#555;
+
+}
+
+
+
+.progress-bar{
+
+    width:100%;
+
+    height:18px;
+
+    background:white;
+
+    border-radius:50px;
+
+    overflow:hidden;
+
+    box-shadow:
+    0 5px 15px rgba(0,0,0,.15);
+
+}
+
+
+
+#progressFill{
+
+    height:100%;
+
+    width:0%;
+
+    background:
+    linear-gradient(
+        90deg,
+        #ff66b3,
+        #8E2DE2
+    );
+
+    transition:.5s;
+
+}
+
+
+
+/*=========================================================
+        SOBRES
+=========================================================*/
+
+
+.envelopes{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    flex-wrap:wrap;
+
+    gap:35px;
+
+    margin-top:20px;
+
+}
+
+
+
+.envelope{
+
+    width:180px;
+
+    height:120px;
+
+    position:relative;
+
+    cursor:pointer;
+
+    transition:.4s;
+
+}
+
+
+
+.envelope:hover{
+
+    transform:
+    translateY(-12px);
+
+}
+
+
+
+.paper{
+
+    width:180px;
+
+    height:110px;
+
+    background:white;
+
+    position:absolute;
+
+    bottom:0;
+
+    border-radius:10px;
+
+    box-shadow:
+    0 15px 25px rgba(0,0,0,.18);
+
+}
+
+
+
+.flap{
+
+    width:180px;
+
+    height:80px;
+
+    background:#ff80ab;
+
+    position:absolute;
+
+    top:0;
+
+    clip-path:
+    polygon(
+        0 0,
+        100% 0,
+        50% 100%
+    );
+
+    transform-origin:top;
+
+    transition:.8s;
+
+    z-index:3;
+
+}
+
+
+
+.envelope.opening .flap{
+
+    transform:
+    rotateX(180deg);
+
+}
+
+
+
+.label{
+
+    position:absolute;
+
+    bottom:18px;
+
+    width:100%;
+
+    color:#8E2DE2;
+
+    font-weight:600;
+
+    z-index:5;
+
+}
+
+
+
+/*=========================================================
+        TARJETA DEL CASO
+=========================================================*/
+
+
+.card{
+
+    width:700px;
+
+    max-width:95%;
+
+    margin:50px auto;
+
+    background:white;
+
+    border-radius:20px;
+
+    padding:35px;
+
+    box-shadow:
+
+    0 20px 40px rgba(0,0,0,.18);
+
+    animation:
+    aparecer .5s ease;
+
+}
+
+
+
+.card-header h2{
+
+    color:#8E2DE2;
+
+    margin-bottom:20px;
+
+}
+
+
+
+.card-body p{
+
+    color:#555;
+
+    font-size:18px;
+
+    line-height:1.6;
+
+}
+
+
+
+/*=========================================================
+        OPCIONES
+=========================================================*/
+
+
+.answers{
+
+    display:grid;
+
+    gap:15px;
+
+    margin-top:30px;
+
+}
+
+
+
+.option{
+
+    padding:15px;
+
+    border:none;
+
+    border-radius:12px;
+
+    background:#F3E8FF;
+
+    color:#555;
+
+    font-size:17px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+
+
+.option:hover{
+
+    background:#D9B8FF;
+
+    transform:scale(1.03);
+
+}
+
+
+
+.option.selected{
+
+    background:#8E2DE2;
+
+    color:white;
+
+}
+/*=========================================================
+        BOTONES
+=========================================================*/
+
+
+#checkButton,
+#correctButton{
+
+    margin-top:30px;
+
+    padding:15px 35px;
+
+    border:none;
+
+    border-radius:40px;
+
+    font-size:18px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+
+
+#checkButton{
+
+    background:#8E2DE2;
+
+    color:white;
+
+}
+
+
+
+#checkButton:hover{
+
+    background:#A855F7;
+
+    transform:scale(1.05);
+
+}
+
+
+
+#correctButton{
+
+    background:#22c55e;
+
+    color:white;
+
+}
+
+
+
+#correctButton:hover{
+
+    background:#16a34a;
+
+    transform:scale(1.05);
+
+}
+
+
+
+/*=========================================================
+        OCULTAR ELEMENTOS
+=========================================================*/
+
+
+.hidden{
+
+    display:none !important;
+
+}
+
+
+
+/*=========================================================
+        GLOBO
+=========================================================*/
+
+
+.balloon{
+
+    position:fixed;
+
+    top:50%;
+
+    left:50%;
+
+    transform:
+    translate(-50%,-50%);
+
+
+    width:330px;
+
+    min-height:230px;
+
+
+    background:
+    linear-gradient(
+        180deg,
+        #ff6fb5,
+        #ff4d94
+    );
+
+
+    border-radius:
+    50% 50% 45% 45%;
+
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+
+    color:white;
+
+
+    box-shadow:
+
+    0 20px 40px rgba(0,0,0,.25);
+
+
+    z-index:1000;
+
+
+    animation:
+
+    aparecerGlobo .5s ease;
+
+}
+
+
+
+.balloon h2{
+
+    font-size:25px;
+
+    margin-bottom:15px;
+
+}
+
+
+
+.balloon h3{
+
+    font-size:22px;
+
+}
+
+
+
+/* Botón regresar */
+
+
+#backButton{
+
+    margin-top:25px;
+
+    padding:12px 30px;
+
+    border:none;
+
+    border-radius:30px;
+
+    background:white;
+
+    color:#ff4d94;
+
+    font-size:17px;
+
+    font-weight:bold;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+
+
+#backButton:hover{
+
+    transform:scale(1.08);
+
+}
+
+
+
+/*=========================================================
+        ANIMACIÓN GLOBO
+=========================================================*/
+
+
+@keyframes aparecerGlobo{
+
+
+    from{
+
+        opacity:0;
+
+        transform:
+        translate(-50%,-50%)
+        scale(.5);
+
+    }
+
+
+    to{
+
+        opacity:1;
+
+        transform:
+        translate(-50%,-50%)
+        scale(1);
+
+    }
+
+
+}
+
+
+
+
+/*=========================================================
+        CONFETI
+=========================================================*/
+
+
+.confetti{
+
+
+    position:fixed;
+
+    top:-20px;
+
+    width:12px;
+
+    height:18px;
+
+
+    z-index:2000;
+
+
+    animation:
+
+    caerConfeti linear forwards;
+
+
+}
+
+
+
+@keyframes caerConfeti{
+
+
+    from{
+
+        transform:
+        translateY(0)
+        rotate(0deg);
+
+    }
+
+
+    to{
+
+        transform:
+        translateY(110vh)
+        rotate(720deg);
+
+    }
+
+
+}
+
+
+
+
+/*=========================================================
+        MENSAJE ERROR
+=========================================================*/
+
+
+.error-message{
+
+
+    position:fixed;
+
+
+    top:30px;
+
+
+    left:50%;
+
+
+    transform:
+    translateX(-50%);
+
+
+
+    background:#ef4444;
+
+
+    color:white;
+
+
+    padding:15px 30px;
+
+
+    border-radius:30px;
+
+
+    font-weight:bold;
+
+
+    z-index:3000;
+
+
+    animation:
+    aparecer .3s ease;
+
+
+}
+
+
+
+
+/*=========================================================
+        SOBRE COMPLETADO
+=========================================================*/
+
+
+.envelope.completed{
+
+
+    display:none;
+
+}
+
+
+
+/*=========================================================
+        PANTALLA FINAL
+=========================================================*/
+
+
+.finish{
+
+
+    width:500px;
+
+
+    max-width:90%;
+
+
+    margin:60px auto;
+
+
+    background:white;
+
+
+    padding:40px;
+
+
+    border-radius:20px;
+
+
+    box-shadow:
+
+    0 20px 40px rgba(0,0,0,.2);
+
+
+}
+
+
+
+.finish h2{
+
+
+    color:#8E2DE2;
+
+
+    font-size:35px;
+
+
+}
+
+
+
+.finish p{
+
+
+    margin-top:15px;
+
+
+    color:#555;
+
+
+}
+
+
+
+#restart{
+
+
+    margin-top:25px;
+
+
+    padding:15px 35px;
+
+
+    border:none;
+
+
+    border-radius:40px;
+
+
+    background:#8E2DE2;
+
+
+    color:white;
+
+
+    font-size:18px;
+
+
+    cursor:pointer;
+
+
+}
+
+
+
+
+#restart:hover{
+
+
+    background:#A855F7;
+
+
+}
+
+
+
+/*=========================================================
+        ANIMACIONES
+=========================================================*/
+
+
+@keyframes aparecer{
+
+
+    from{
+
+        opacity:0;
+
+        transform:
+        translateY(30px);
+
+    }
+
+
+    to{
+
+        opacity:1;
+
+        transform:
+        translateY(0);
+
+    }
+
+
+}
+
+
+
+/*=========================================================
+        RESPONSIVE
+=========================================================*/
+
+
+@media(max-width:700px){
+
+
+    h1{
+
+        font-size:2rem;
+
+    }
+
+
+
+    .envelope{
+
+        width:150px;
+
+    }
+
+
+
+    .paper,
+    .flap{
+
+        width:150px;
+
+    }
+
+
+
+    .balloon{
+
+        width:280px;
+
+    }
+
+
+}
